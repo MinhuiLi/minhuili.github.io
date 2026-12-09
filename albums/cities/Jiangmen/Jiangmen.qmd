@@ -1,0 +1,15 @@
+---
+title: "**Jiangmen**"
+description: "Familiar streets and everyday scenes from my hometown in Guangdong."
+image: Jiangmen/JM01.jpg
+lightbox: true
+---
+
+![Jiangmen’s skyline beyond a tree-lined waterway.](JM01.jpg){.lightbox}
+
+![A quiet brick path shaded by tall trees.](JM02.jpg){.lightbox}
+
+![A yellow courtyard café in a traditional building, framed by leafy branches.](JM03.jpg){.lightbox}
+
+![An egret painted on a neighbourhood utility box.](JM04.jpg){.lightbox}
+

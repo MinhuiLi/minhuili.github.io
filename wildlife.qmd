@@ -1,0 +1,19 @@
+---
+title: "Wildlife"
+listing:
+  type: grid
+  sort: false
+  contents:
+    - title: "Wildlife in Nepal"
+      description: "Highlights from a fantastic trip to Chitwan National Park in Nepal."
+      path: "albums/wildlife/Nepal/Nepal.qmd"
+      image: "albums/wildlife/Nepal/NP01.jpg"
+    - title: "Wildlife in Australia"
+      description: "Exploring the wonderful city of Brisbane and discovering its rich biodiversity."
+      path: "albums/wildlife/Brisbane/Brisbane.qmd"
+      image: "albums/wildlife/Brisbane/BB01.jpg"
+format: html
+---
+
+
+A collection of wildlife photographs from places I’ve explored.

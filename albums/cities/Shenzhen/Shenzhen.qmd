@@ -1,0 +1,15 @@
+---
+title: "**Shenzhen**"
+description: "Seascapes and shorebirds along Shenzhen Bay."
+image: albums/cities/Shenzhen/SZ06.jpg
+lightbox: true
+---
+
+![Great Egrets](SZ01.jpg){.lightbox}
+
+![Eurasian Wigeon](SZ02.jpg){.lightbox}
+
+
+![Black-headed Gull](SZ03.jpg){.lightbox}
+
+![Dapeng Peninsula](SZ07.jpg){.lightbox}

@@ -1,0 +1,8 @@
+---
+title: "**Nepal**"
+description: "Highlights from a fantastic trip to Chitwan National Park in Nepal."
+image: Nepal/NP01.jpg
+lightbox: true
+---
+
+![Two rhinos bathing in the river on a quiet, sunny morning in Chitwan National Park.](NP01.jpg){.lightbox}

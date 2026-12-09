@@ -1,0 +1,22 @@
+---
+title: "Cities"
+listing:
+  type: grid
+  sort: false
+  contents:
+    - title: "Jiangmen - Homeland"
+      description: "Familiar streets and everyday scenes from my hometown in Guangdong."
+      path: "albums/cities/Jiangmen/Jiangmen.qmd"
+      image: "albums/cities/Jiangmen/JM01.jpg"
+    - title: "Shenzhen - Between Mountains and Sea"
+      description: "Seascapes and shorebirds along Shenzhen Bay."
+      path: "albums/cities/Shenzhen/Shenzhen.qmd"
+      image: "albums/cities/Shenzhen/SZ06.jpg"
+    - title: "Shanghai — Nature in a Modern City"
+      description: "Street scenes, parks, and everyday moments from my time in Shanghai."
+      path: "albums/cities/Shanghai/Shanghai.qmd"
+      image: "albums/cities/Shanghai/SH03.png"
+format: html
+---
+
+A collection of photographs from cities I’ve lived in and explored.

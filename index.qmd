@@ -1,11 +1,29 @@
 ---
-title: "minhuili.github.io"
+title: "Minhui Li"
+about:
+  template: jolla
+  image: images/Minhui Li_profile.jpg
+  links:
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/minhui-li-b277b8392/
+    - icon: researchgate
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Minhui-Li-11?ev=hdr_xprf
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=JROom_AAAAAJ&hl=en
+    - icon: github
+      text: Github
+      href: https://github.com/MinhuiLi
 ---
 
-This is a Quarto website.
+*PhD student in Resources, Environment and Sustainability*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+University of British Columbia
 
-```{r}
-1 + 1
-```
+
+I am a PhD student in Resources, Environment and Sustainability at the University of British Columbia. I study how wildlife responds to urbanization and how cities can support human–wildlife coexistence.
+
+[Explore my research](research.qmd)
+

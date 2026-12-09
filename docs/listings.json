@@ -1,0 +1,21 @@
+[
+  {
+    "listing": "/cities.html",
+    "items": [
+      "/albums/cities/Jiangmen/Jiangmen.html",
+      "/albums/cities/Shenzhen/Shenzhen.html",
+      "/albums/cities/Shanghai/Shanghai.html"
+    ]
+  },
+  {
+    "listing": "/wildlife.html",
+    "items": [
+      "/albums/wildlife/Nepal/Nepal.html",
+      "/albums/wildlife/Brisbane/Brisbane.html"
+    ]
+  },
+  {
+    "listing": "/albums/cities/Shanghai/Shanghai.html",
+    "items": []
+  }
+]

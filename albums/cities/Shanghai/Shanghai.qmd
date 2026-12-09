@@ -1,0 +1,14 @@
+---
+title: "**Shanghai**"
+description: "Street scenes, parks, and everyday moments from my time in Shanghai."
+image: Shanghai/SH03.png
+lightbox: true
+---
+
+![Cherry blossoms along the Xuhui Riverside](SH01.jpg){.lightbox}
+
+![Spring in Jingan Temple](SH02.jpg){.lightbox}
+
+![Tulips in bloom at Fudan University’s Handan Campus](SH04.jpg){.lightbox}
+
+![Guanghua Tower at Fudan University’s Handan Campus](SH05.jpg){.lightbox}

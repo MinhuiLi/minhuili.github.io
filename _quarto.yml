@@ -3,20 +3,36 @@ project:
   output-dir: docs
 
 website:
-  title: "minhuili.github.io"
+  title: "Minhui Li"
+  favicon: images/favicon.png
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: " "
+        icon: house-door-fill
+      - href: about.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - sidebar:photo-gallery
+
+  sidebar:
+      - id: photo-gallery
+        title: "Photo Gallery"
+        style: docked
+        background: light
+        contents:
+        - href: cities.qmd
+          text: Cities
+        - href: wildlife.qmd
+          text: Wildlife
 
 format:
   html:
     theme:
-      - cosmo
+      - minty
       - brand
     css: styles.css
     toc: true
-
 
 
